@@ -4,9 +4,7 @@
 
 For
 
-$$
-\frac{x^2}{25}+\frac{y^2}{9}=1,
-$$
+$$\frac{x^2}{25}+\frac{y^2}{9}=1,$$
 
 find the semiaxis lengths, the intercepts with the coordinate axes, and make a sketch. Explain along which axis the ellipse is more stretched and how this is visible in the equation.
 
@@ -22,4 +20,16 @@ Intercepts with the coordinate axes:
 
 The ellipse is more stretched along the **$x$-axis** because the larger denominator ($25 > 9$) is under $x^2$, which makes the horizontal semiaxis ($5$) longer than the vertical semiaxis ($3$).
 
-**Sketch:** A horizontal oval centered at $(0,0)$ spanning from $x=-5$ to $x=5$ and from $y=-3$ to $y=3$.
+**Sketch:**
+
+```text
+               y
+               ^
+             (0,3)
+        .------*------.
+      .'       |       '.
+(-5,0)*--------+--------*(5,0) -> x
+      '.       |       .'
+        '------*------'
+            (0,-3)
+```

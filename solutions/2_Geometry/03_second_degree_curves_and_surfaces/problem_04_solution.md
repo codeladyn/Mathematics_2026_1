@@ -4,9 +4,7 @@
 
 For
 
-$$
-y^2=12x,
-$$
+$$y^2=12x,$$
 
 identify the vertex, axis of symmetry, and opening direction. Find points on the parabola for $x=3$ and use them to make a sketch.
 
@@ -19,10 +17,23 @@ From $y^2 = 12x$:
 
 Substitute $x = 3$:
 
-$$
-y^2 = 12(3) = 36 \implies y = \pm 6
-$$
+$$y^2 = 12(3) = 36 \implies y = \pm 6$$
 
 This gives the two points $(3, 6)$ and $(3, -6)$.
 
-**Sketch:** A smooth U-shaped curve starting at the vertex $(0,0)$ and opening to the right, passing symmetrically through $(3,6)$ above the $x$-axis and $(3,-6)$ below it.
+**Sketch:**
+
+```text
+        y
+        ^          *(3,6)
+        |        .'
+        |      .'
+        |    .'
+        |  .'
+  ------+*(0,0)----3-----> x  (axis of symmetry: y = 0)
+        |  '.
+        |    '.
+        |      '.
+        |        '.
+        |          *(3,-6)
+```
